@@ -14,6 +14,7 @@ export default defineConfig({
       name: 'host',
       filename: 'remoteEntry.js',
       manifest: true,
+      dts: false,
       remotes: {},
       exposes: {},
       shared: {
