@@ -1,0 +1,9 @@
+{
+  "name": "mf-vite-workspace-singleton-repro",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "build": "pnpm --filter @repro/host build",
+    "preview": "pnpm --filter @repro/host preview"
+  }
+}

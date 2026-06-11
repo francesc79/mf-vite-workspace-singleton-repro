@@ -1,0 +1,18 @@
+{
+  "name": "@repro/host",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "@repro/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@module-federation/vite": "1.16.6",
+    "vite": "^8.0.0"
+  }
+}
